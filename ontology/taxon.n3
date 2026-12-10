@@ -1,0 +1,20 @@
+@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ecopunk.org/entity/taxa/strepera-graculina> a eco:AvianSpecimen ;
+    dct:title "Pied currawong (Strepera graculina)" ;
+    dwc:scientificName "Strepera graculina" ;
+    dwc:vernacularName "Pied currawong" ;
+    dwc:order "Passeriformes" ;
+    dwc:family "Artamidae" ;
+    eco:bodyPlan "passerine_heavy_bill" ;
+    eco:bodyLengthM "0.47"^^xsd:decimal ;
+    eco:spanM "0.7"^^xsd:decimal ;
+    eco:adultMassKg "0.3"^^xsd:decimal ;
+    eco:groundContact "toe_y_0" ;
+    eco:nonViolent true ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/strepera-graculina#socket_toe_contact> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/strepera-graculina#socket_perch> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/strepera-graculina#socket_gaze> .
